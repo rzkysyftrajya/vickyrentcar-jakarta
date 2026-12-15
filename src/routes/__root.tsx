@@ -228,18 +228,14 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="id">
       <head>
-        
-       <--! Awal Google Tag Manager --!>
-
-         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NC74DMHR"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-
-         <--! End Google Tag Manager --!>
-
+        {/* Awal Google Tag Manager */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NC74DMHR" />
+        <script>{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        `}</script>
+        {/* End Google Tag Manager */}
 
         <HeadContent />
 
