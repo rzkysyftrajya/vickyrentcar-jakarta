@@ -229,7 +229,7 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="id">
       <head>
         
-       <--! Awal Google Tag Manager --!>
+      {/* Awal GTM*/}
 
          <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NC74DMHR"></script>
 <script>
@@ -238,7 +238,8 @@ function RootShell({ children }: { children: ReactNode }) {
   gtag('js', new Date());
 </script>
 
-         <--! End Google Tag Manager --!>
+                 {/* End GTM */}
+
 
 
         <HeadContent />
